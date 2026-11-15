@@ -1,0 +1,6 @@
+{
+  "name": "Jess Cleaning — All Things Cleaning",
+  "description": "Independent residential cleaning service in Sooke and Greater Victoria, BC. Deep cleans, move-in and move-out cleans, post-construction clean-ups, and 30-minute walkthrough consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
